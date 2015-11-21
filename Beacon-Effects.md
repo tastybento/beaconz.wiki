@@ -10,13 +10,17 @@ These effects give bonuses to nearby allied players:
 
 Block & Effect:
 
-* Diamond Block :: Health Regen
-* 
+* Diamond Block :: Resistance
+* Gold Block :: Health Regen
+* Iron Block :: Strength
+* Emerald Block :: Speed
 
 #### Items as prizes
 
 * Obsidian
 * Diamond Block
+* Netherrack
+* Emerald
 * Blaze Rod
 
 ### Negative effects: 
@@ -30,6 +34,7 @@ Block :: Effect
 * Soul Sand :: Mining Fatigue
 * Redstone Block :: Hunger
 * Purpur :: Levitation
+* Netherrack :: Poison
 * 
 
 #### Blocks that have effects
