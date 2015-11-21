@@ -12,6 +12,8 @@ Beaconz is planning two release versions, a mini-game designed for fast paced pl
 
 The Beaconz Minigame is played on a small map with a locked world border. Players all join at the same time and the game is over when a victory condition is reached. 
 
-## Long Game: 
+## [Long Game](Longgame): 
 
 The Beaconz long game is designed to add extra functionality and reasons for conflict between warring factions on large multiplayer servers.  There is typically no victory condition in this mode. 
+
+## [Configuration](Configuration)
