@@ -10,13 +10,14 @@ These effects give bonuses to nearby allied players:
 
 Block & Effect:
 
-Diamond Block :: Health Regen
+* Diamond Block :: Health Regen
+* 
 
 #### Items as prizes
 
-Obsidian
-Diamond Block
-Blaze Rod
+* Obsidian
+* Diamond Block
+* Blaze Rod
 
 ### Negative effects: 
 
@@ -26,10 +27,13 @@ These effects harm enemy players to make capturing beacons more difficult:
 
 Block :: Effect
 
-Soul Sand :: Mining Fatigue
-Redstone Block :: Hunger
+* Soul Sand :: Mining Fatigue
+* Redstone Block :: Hunger
+* Purpur :: Levitation
+* 
 
+#### Blocks that have effects
 
-#### Blocks that prevent capture
-
-Mossy Cobblestone :: Regenerates itself every 5 seconds if beacon is still under allied control
+* Mossy Cobblestone :: Regenerates itself every 5 seconds if beacon is still under allied control
+* Sea Lantern :: Guardian Laser
+* 
