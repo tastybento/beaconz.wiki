@@ -1,0 +1,83 @@
+This is the landing page for the configuration file
+
+Config file for Beaconz
+world:
+  # Beaconz world
+  name: beaconz
+  # Distribution of beacons the large the number, the more beacons are made
+  distribution: 0.08
+  # Size of the world - a barrier will be created using worldborder if size > 0
+  size: 300
+  # Center
+  xcenter: 1000
+  zcenter: 1000
+  # Random spawn - if true, players will spawn randomly (within the world border if set)
+  randomspawn: false
+  # Seed adjustment
+  seedadjustment: 0  
+  # Starter inventory
+  # Format Material:Qty or Material:Data:Qty
+  newbiekit:
+  - "DIAMOND_PICKAXE:1"
+  - "SUGAR_CANE:1"
+  # Hack cool down - how long a player has to wait until they can try to hack a beacon
+  # in minutes
+  hackcooldown: 1
+  # Effect if you hack during the cooldown period. Format is Effect:Amplifier
+  # Options are: Blindness, Confusion, Harm, Hunger, Slow, Slow_digging, Weakness, Wither
+  # Amplifier is a number, .e.g, 0, 1
+  overhackeffects:
+  - "SLOW_DIGGING:1"
+  # Rewards from hacking
+  # Format is "Id#/Material:[Durability/Qty]:Qty=%Chance"
+  enemygoodies:
+  - "DIAMOND:1=10"
+  - "MOB_SPAWNER:1=2"
+  - "GOLD_INGOT:1=15"
+  - "DIAMOND_SWORD:1=5"
+  - "DISPENSER:1=20"
+  - "REDSTONE_BLOCK:1=10"
+  teamgoodies:
+  - "DIAMOND:1=5"
+  - "OBSIDIAN:1=5"
+  - "STONE:1=30"
+  - "IRON_INGOT:1=5"  
+  # Effects from going into enemy triangle fields
+  # Effects are cumulative
+  enemyfieldeffects:
+    # When in 1 field
+    1:
+    # Format is "Effect:Duration:Amplifier"
+    - "HUNGER:200:1"
+    # When in 2 fields
+    2:
+    - "SLOW_DIGGING:200:1"
+    3:
+    - "WEAKNESS:200:1"
+    4:
+    - "SLOW:200:1"
+    5:
+    - "CONFUSION:200:1"
+    6:
+    - "POISON:200:1"
+    7:
+    - "BLINDNESS:200:1"
+    8:
+    - "WITHER:200:1"
+  friendlyfieldeffects:
+    1:
+    - "SPEED:200:1"
+    2:
+    - "DAMAGE_RESISTANCE:200:1"
+    3:
+    - "FAST_DIGGING:200:1"
+    4:
+    - "JUMP:200:1"
+    5:
+    - "REGENERATION:200:1"
+    6:
+    - "HEALTH_BOOST:200:1"
+    7:
+    - "NIGHT_VISION:200:1"
+    8:
+    - "INVISIBILITY:200:1"
