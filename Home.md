@@ -8,7 +8,7 @@ Beaconz is a minecraft mod that adds area control and capture point features to 
 
 # Game Play: 
 
-Players join the Beaconz world and are assigned to the smallest team. Players are given a starting kit and spawned at their team spawn point. 
+Players join the Beaconz world and are assigned to the smallest team. Players are given a starting kit and spawned at their team spawn point. Players run through the world 
 
 
 
