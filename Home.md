@@ -4,6 +4,8 @@ Welcome to the Beaconz wiki!
 
 Beaconz is a minecraft mod that adds area control and capture point features to default minecraft.  It's based on Spigot 1.8.8 and runs server side with the vanilla requirement. This is the development page for the Beaconz mod. 
 
+[Known Bugs](Known Bugs)
+
 # Planned Releases:
 
 Beaconz is planning two release versions, a mini-game designed for fast paced play on mini-game servers, and a massive multiplayer mod designed to add area control features to multiplayer servers and add structured conflict between teams. 
