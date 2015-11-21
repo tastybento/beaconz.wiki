@@ -11,6 +11,7 @@ This is the landing page for all ideas currently under consideration and not yet
 ### Beaconz level: 
 
 1. Join smallest team on entering world
+1. Evenly distribute spawning locations based on number of teams. 
 1. Send alert for triangle creation (to team or to all?)
 1. Give players armor in starting kit (or turn off hostile mobs?)
 1. Show shaded triangles on Dynmap
