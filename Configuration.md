@@ -2,7 +2,7 @@ This is the landing page for the configuration file
 
 Config file for Beaconz
 world:
-  # Beaconz world
+Beaconz world
   name: beaconz
   # Distribution of beacons the large the number, the more beacons are made
   distribution: 0.08
