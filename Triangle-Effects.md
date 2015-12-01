@@ -2,20 +2,14 @@ Being in a triangle gives the player potion effects as follows:
 
 ## Friendly effects
 All effects last for 8 seconds
+
 1. Speed I
- 
 2. Damage Resistance I
-
 3. Fast Digging I
-
 4. Jump I
-
 5. Regeneration I
-
 6. Health Boost I
-
 7. Night Vision
-
 8. Invisibility
 
 ## Effects on enemy players
