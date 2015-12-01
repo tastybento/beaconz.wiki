@@ -20,6 +20,7 @@ All effects last for 8 seconds
 
 ## Effects on enemy players
 All effects last for 8 seconds
+
 1. Hunger I
 2. Mining Fatigue I
 3. Weakness I
