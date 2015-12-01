@@ -1,4 +1,3 @@
-# Triangle Effects
 Being in a triangle gives the player potion effects as follows:
 
 ## Friendly effects
