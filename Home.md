@@ -25,10 +25,13 @@ Beaconz are randomly found throughout the world, but are never completely underg
 ## Capturing Unowned Beacon
 Unowned beaconz are capped with an obsidian block. To capture one, all the blocks above the diamond base blocks must first be cleared. This includes tree leaves and anything overhanging the beacon base area. Once that is done, the player breaks the obsidian block and it becomes a stained glass of their team color. They are then rewarded with a beacon map that can be used to link to another beacon.
 
-### Beacon Linking
+## Beacon Linking
 A player uses a beacon map and experience points to link beacons. After obtaining a beacon map from one beacon the player takes the map to another beacon to be linked and hits the beacon. If the player has sufficient experience points and the beacon is within range, the beacons will be linked and the map and experience points consumed. Each beacon can have up to 6 links. 
 
 Beaconz cannot be linked if they are over 500 blocks distant unless range extender blocks are added to either of the beaconz. Gold block adds 50 to the range, and diamond blocks add 200. Once placed, range extender blocks cannot be removed without them being destroyed, along with the longest link from the beacon, so place them with care.
+
+## Making a triangle
+When a player links three beaconz together into a triangle, it forms a area of control. The team obtains points for the new area covered. Overlapping area does not count towards the score, but it does increase the power of the triangle. The more overlapping the triangles are, the more powerful the triangle is. For friendly team players, the effects take the form of positive potion effects, like haste, jump, health regeneration and night vision, whereas for enemy players, the effects are negative potions, like hunger, blindness and wither. For high levels of coverage, a team can effectively prevent enemy players from entering completely without dying an horrible and gruesome death. Triangle effect details can be found [here](Triangle Effects)
 
 ## Defending Beaconz
 Teams that have captured a beacon can and should place blocks around it to defend it. 
