@@ -1,6 +1,7 @@
 This is the landing page for the configuration file
 
     Config file for Beaconz
+```
 world:
 Beaconz world
   name: beaconz
@@ -81,3 +82,4 @@ Beaconz world
     - "NIGHT_VISION:200:1"
     8:
     - "INVISIBILITY:200:1"
+```
